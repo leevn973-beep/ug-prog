@@ -1,29 +1,20 @@
-/* 
-ex4 
-*/
 
 #include <stdio.h>
 
-void ft_pyramid(int number){
-int ligne;
-int colonne;
+void ft_print_number_len(int number)
+{
+    int len;
 
-ligne = 0;
+    len = 0;
 
-while(ligne <= number){
-    
-    
-    colonne = 0;
-    
-    while(colonne <= ligne){
-       printf("%d", colonne); 
-       
-       colonne ++; // passer à la colonne suivante
-    
-     }
-    
-    printf("\n");
-    ligne ++; // passer à la ligne suivante
-}
-    
+    if (number == 0)
+        len = 1;
+
+    while (number != 0)
+    {
+        number = number / 10;
+        len++;
+    }
+
+    printf("%d\n", len);
 }

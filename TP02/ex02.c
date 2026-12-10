@@ -1,25 +1,8 @@
-
-/* 
-ex3 
-*/
-
-
-int ft_cumulative(int number){
-    
- int i;
- int somme;
- 
- i = 1 ;
- somme = 0 ;
- 
- while(i <= number){
-     
-    somme = somme + i ;
-    
-    i++ ;
-     
- }
-    
-   return(somme);
-    
+int ft_is_even(int number)
+{
+    if (number % 2 == 0)
+        return (1);
+    else
+        return (0);
 }
+
