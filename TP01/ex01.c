@@ -11,7 +11,7 @@ int main(void)
 int number;
 int x;
 
-number = 5;
+number = 3;
 x = 0;
 
 while ( x < number ){

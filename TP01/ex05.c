@@ -19,7 +19,7 @@ int main(void)
     int i;
 
    
-    number = 4;
+    number = 999;
 
     
     somme = 0;
@@ -37,7 +37,7 @@ int main(void)
     }
 
     
-    printf("%d\n", somme);
+    printf("%d""\n", somme);
 
     return 0;
 }
