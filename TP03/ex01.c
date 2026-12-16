@@ -1,26 +1,17 @@
-
-#include <stdio.h>
-
-void ft_print_range(int start, int end, int step)
+int ft_sqrt(int number)
 {
     int i;
 
-    i = start;
-    while ((step > 0 && i <= end) || (step < 0 && i >= end))
+    if (number < 0)
+        return (-1);
+    if (number == 0)
+        return (0);
+    i = 1;
+    while (i <= number / i)
     {
-        if (i % 2 == 0)
-            printf("%d ", i);
-        if (i == end)
-            break;
-        i += step;
+        if (number % i == 0 && number / i == i)
+            return (i);
+        i++;
     }
+    return (-1);
 }
-
-void ft_print_even_numbers_in_range(int start, int end)
-{
-    if (start <= end)
-        ft_print_range(start, end, 1);
-    else
-        ft_print_range(start, end, -1);
-}
-

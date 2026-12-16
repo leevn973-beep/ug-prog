@@ -1,15 +1,15 @@
-
 int ft_sqrt(int number)
 {
     int i;
 
     if (number < 0)
         return (-1);
-    i = 0;
-    while (i <= number / (i + 1))
+    if (number == 0)
+        return (0);
+    i = 1;
+    while (i <= number / i)
     {
-        if (i == number / (i + 1)
-            && number % (i + 1) == 0)
+        if (number % i == 0 && number / i == i)
             return (i);
         i++;
     }
