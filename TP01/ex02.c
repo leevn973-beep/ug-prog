@@ -1,17 +1,10 @@
-/*
-Exercice 02
-Fichier attendu : ex02.c
-Fonctions de bibliothèque autorisées : printf
-*/
-
-
 #include <unistd.h>
 
 int main(void)
 {
         int number;
 
-        number = 3;
+        number = 5;
 
     // Compteur de la boucle
     int i;
